@@ -1,0 +1,76 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  font-family: system-ui, sans-serif;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  background: #1a1a2e;
+  color: #e2e8f0;
+  flex-shrink: 0;
+}
+
+.app-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  color: #7dd3fc;
+}
+
+.app-main {
+  flex: 1;
+  overflow: hidden;
+}
+
+.explorer-wrapper {
+  height: 100%;
+}
+
+/* EndpointBar */
+.endpoint-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.endpoint-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+.endpoint-input {
+  flex: 1;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  font-family: monospace;
+  outline: none;
+}
+
+.endpoint-input:focus {
+  border-color: #7dd3fc;
+}

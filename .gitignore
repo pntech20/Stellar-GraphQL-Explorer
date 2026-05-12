@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.env.*
+
+# Issue management scripts (maintainer-only)
+scripts/
+issues/
+.issues/
+issue-scripts/
+wave-scripts/
+.github/issue-bodies/
+
+# Logs
+*.log
+npm-debug.log*
