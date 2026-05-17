@@ -6,18 +6,25 @@ interface Props {
   endpoint: string;
 }
 
+const DEFAULT_QUERY = `# Fetch the 5 most recent Stellar transactions
+{
+  transactions(limit: 5) {
+    hash
+    ledgerSequence
+    sourceAccount
+    successful
+  }
+}`;
+
 /**
  * Full GraphiQL explorer panel pointed at the given endpoint.
- *
- * TODO: inject default query examples for Stellar-specific queries
- * (transactions, contractEvents) so new users have a starting point.
  */
 export function Explorer({ endpoint }: Props) {
   const fetcher = createGraphiQLFetcher({ url: endpoint });
 
   return (
     <div className="explorer-wrapper">
-      <GraphiQL fetcher={fetcher} />
+      <GraphiQL fetcher={fetcher} defaultQuery={DEFAULT_QUERY} />
     </div>
   );
 }
